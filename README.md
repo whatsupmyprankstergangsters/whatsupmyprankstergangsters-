@@ -16,3 +16,7 @@ shit inna bowl 🔥🔥
 <img width="500" height="460" alt="344" src="https://github.com/user-attachments/assets/f76804c5-8c9f-4511-b7e2-63a3e57ffbd6" />
 spooky SHIITITTTTT
 <img width="719" height="780" alt="274" src="https://github.com/user-attachments/assets/cfb30545-dac5-46b2-904e-1f223ab8bd69" />
+
+<img width="450" height="450" alt="356" src="https://github.com/user-attachments/assets/98aa06a7-a89e-457f-8e95-1bde0207b43c" />
+
+hi guys I'm a plush now who want me
