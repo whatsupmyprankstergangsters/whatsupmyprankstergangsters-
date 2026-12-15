@@ -1,4 +1,4 @@
-# whatsupmyprankstergangsters-
+# whatsupmyprankstergangsters
 shit inna bowl 🔥🔥
 <img width="150" height="20" alt="355" src="https://github.com/user-attachments/assets/25255c4e-8aef-4dfe-a71c-cec1de03d388" />
 <img width="150" height="20" alt="354" src="https://github.com/user-attachments/assets/08758d46-6ff4-4ef2-b601-2151ac5b8d21" />
